@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Generated literature libraries (large, data-bearing; never commit)
+AI_Literature_Library*/
+AI_Literature_Library_TEST*/
+AI_Literature_Library_*/
+
+# Logs and temporary files
+*.log
+*.tmp
